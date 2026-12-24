@@ -1,0 +1,7 @@
+named,plain,size,note
+0x00560488,0,12004,demoKey00: 1500 steps in place of 1800; the first number says so
+0x00563CD0,0,12004,demoKey01: the same
+0x0056C900,0,48,pZoneZ4: the longer text of the Korean release
+0x00568DE8,0,132,dispMesTbl: 33 messages in place of 29; startMessage asks for number 32
+0x00568E60,0,132,dispMesFile: 33 messages in place of 29; startMessage asks for number 32
+0x00554AC8,0,700,romList_mcardrom: 35 pictures in place of 31 (the count is in RF_mcardrom)
